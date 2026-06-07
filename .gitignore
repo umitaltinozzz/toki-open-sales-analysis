@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+.env*
+*.log
+.playwright-mcp/
+__pycache__/
+
+# Legacy/raw data and local pipeline outputs that are not needed at runtime.
+data-pipeline/raw/
+public/data/all_pdfs.json
+public/data/projects.json
+public/data/pdf_json/
+public/data/market*.json
+public/data/*market*.json
+public/data/endeksa*.json
+public/data/endeksa*.csv
+public/data/locations.json
